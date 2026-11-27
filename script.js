@@ -295,7 +295,7 @@ const TOTAL_SCENES = 8;
     "The comfort of our late-night chats & quiet moments 🌙",
     "How you remember tiny details I forgot I even said 🌸",
     "Your soft heart & how effortlessly you make me smile 💖",
-    "Because in a world full of noise, you are my home, Hayati 🌹"
+    "Because in a world full of noise, you are my home, manaswini 🌹"
   ];
   const balloonAimAngles = [-36, -18, 0, 18, 36];
   let currentBalloonIdx = 0;
@@ -709,7 +709,7 @@ const TOTAL_SCENES = 8;
     0, // Scene 0 (Dark Intro): Tap to advance
     0, // Scene 1 (Gift Box & Archery)
     0, // Scene 2 (Cupid Unties): Tap to advance
-    0, // Scene 3 (Happy Birthday Hayati Burst): Tap to advance
+    0, // Scene 3 (Happy Birthday manaswini Burst): Tap to advance
     0, // Scene 4 (Gourmet Animated SVG Cake)
     0, // Scene 5 (Balloons)
     0, // Scene 6 (Wishes List)
@@ -763,7 +763,7 @@ const TOTAL_SCENES = 8;
         .fromTo('#scene-open .top-pill', { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: 'back.out(1.5)' })
         .fromTo('#scene-open .heart-3d', { scale: 0, opacity: 0, rotate: -20 }, { scale: 1, opacity: 1, rotate: 0, duration: 0.9, ease: 'elastic.out(1.2, 0.4)' }, '-=0.3');
     } else if (n === 3) {
-      // Scene 3: Happy Birthday Hayati Burst (MAJOR KINETIC SHOWCASE)
+      // Scene 3: Happy Birthday manaswini Burst (MAJOR KINETIC SHOWCASE)
       initConfetti();
       gsap.timeline()
         .fromTo('.hb-main', 
